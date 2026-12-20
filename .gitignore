@@ -1,0 +1,16 @@
+# 环境变量（.env.example 模板除外）
+.env
+.env.*
+
+# 运行产物
+logs/*.log
+logs/audit/
+__pycache__/
+*.py[cod]
+*.db-journal
+
+# 系统 / 编辑器
+.DS_Store
+.idea/
+.vscode/
+*.swp
